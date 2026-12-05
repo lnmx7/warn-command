@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/warn-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Warn` `Moderation` `Bot` `Code`
 
 ## 🚀 Setup
