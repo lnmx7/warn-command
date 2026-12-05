@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/warn-command)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Slash Commands` `Warn` `Moderation` `Bot` `Code`
+`Discord` `discord.js` `Slash Commands` `Warn` `Moderation` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in a `warn.js` file inside the `commands` folder (it stores warnings in `warns.json` next to the bot)
