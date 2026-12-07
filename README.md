@@ -2,7 +2,7 @@
 
 > A moderation command that warns a member with a reason, saves warnings in a JSON file and shows their warning count. For moderators only (Moderate Members permission).
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/warn-command)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/warn-command)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `Warn` `Moderation` `Bot` `Code`
@@ -33,6 +33,6 @@ See [`warn.js`](warn.js).
 أمر إشراف يحذّر عضو بسبب ويحفظ التحذيرات في ملف JSON ويعرض عدد تحذيراته. للمشرفين فقط (صلاحية إدارة الأعضاء).
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/warn-command/releases)
